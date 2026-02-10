@@ -92,9 +92,9 @@ Both are based on a simple random walk on returns.
 
 ## **📚 Recommended Reading Order**
 
-1. **[[Mathematical Foundations of the Random Walk Simulation]]**  
-2. *(Optional)* `[[How the Code Works]]`  
-3. *(Optional)* `[[Visual Examples]]`  
-4. *(Optional)* `[[Extensions and Future Work]]`  
+1. **[[Mathematical Foundations]]**  
+2. **[[How the Code Works]]**  
+3. **[[Visual Examples]]**  
+4. **[[Extensions and Future Work]]**
 
 ---
