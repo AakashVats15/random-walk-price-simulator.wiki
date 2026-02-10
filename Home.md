@@ -1,7 +1,3 @@
-Here’s a corrected, complete **Wiki homepage** in pure Markdown, with a proper link to the **Mathematical Foundations** page.
-
-You can name this page `Home` in the Wiki, and the math page `Mathematical Foundations of the Random Walk Simulation`.
-
 ---
 
 # **Welcome to the Random Walk Price Simulator Wiki 📈🎲**
@@ -22,7 +18,7 @@ A beginner‑friendly explanation of how random returns translate into price dyn
 - how returns are converted into prices  
 - why log returns are convenient  
 
-👉 Read it here: **[[Mathematical Foundations of the Random Walk Simulation]]**
+👉 Read it here: **[[Mathematical Foundations]]**
 
 ---
 
