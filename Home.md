@@ -30,8 +30,7 @@ A walkthrough of the project structure and logic, including:
 - how plots are produced  
 - how `main.py` orchestrates everything  
 
-👉 Suggested page name: `How the Code Works`  
-*(You can create this page later and link it as: `[[How the Code Works]]`.)*
+👉 Read it here: **[[How the Code Works]]**
 
 ---
 
@@ -42,8 +41,7 @@ A gallery‑style page showing:
 - example return distributions  
 - short commentary on what each plot illustrates  
 
-👉 Suggested page name: `Visual Examples`  
-*(You can create this page and link it as: `[[Visual Examples]]`.)*
+👉 Read it here: **[[Visual Examples]]**
 
 ---
 
@@ -57,8 +55,7 @@ Ideas for extending the project, such as:
 - comparison with Geometric Brownian Motion (GBM)  
 - multi‑asset random walks  
 
-👉 Suggested page name: `Extensions and Future Work`  
-*(You can create this page and link it as: `[[Extensions and Future Work]]`.)*
+👉 Read it here: **[[Extensions and Future Work]]**
 
 ---
 
