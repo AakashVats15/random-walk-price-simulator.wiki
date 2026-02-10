@@ -170,7 +170,7 @@ This modular design makes it easy to:
 
 ## **6. Extending the Code**
 
-Because the architecture is modular, you can easily add:
+Because the architecture is modular, we can easily add:
 
 - Student‑t noise  
 - drift regimes  
